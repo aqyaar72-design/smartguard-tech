@@ -1,46 +1,43 @@
-# SmartGuard Tech Website
+SMARTGUARD TECH – WEBSITE AF-SOOMAALI
 
-Website responsive ah oo loogu talagalay SmartGuard Tech. Waxaa ku jira:
-- Home / Hero section oo isticmaalaya logo-ga shirkadda
-- Services iyo product categories
-- Dalab form leh email, country code (+254 Kenya / +252 Somalia), phone, location, product iyo quantity
-- Form-ku wuxuu diyaariyaa fariin WhatsApp ah oo loo diro +254795771818
-- SEO basics: title, meta description, keywords, Open Graph, schema.org LocalBusiness
-- Python Flask server; ma jiro Supabase ama database
+Waxyaabaha ku jira:
+- Website Af-Soomaali ah oo mobile iyo desktop la jaanqaadaya.
+- Bogga hore (Hero), adeegyada, alaabaha, kooxda rakibidda, nagu saabsan iyo foomka dalabka.
+- Sawirrada aad soo dirtay ayaa lagu daray.
+- Foomka dalabku wuxuu WhatsApp ugu diraa +254795771818.
+- Dalka waxaa laga dooran karaa Kenya (+254) ama Soomaaliya (+252).
+- SEO: title, description, keywords, Open Graph, canonical, robots.txt, sitemap.xml iyo schema.org.
 
-## Sida VS Code loogu furo (Windows)
-
-1. Ka fur ZIP-ka (Extract All).
-2. VS Code ka dooro **File > Open Folder** oo fur folder-ka `SmartGuard_Tech_Website`.
-3. Fur Terminal gudaha VS Code.
-4. Ku rakib Flask:
-
-   ```bash
+SIDA LOO FURTO VS CODE (Windows):
+1. ZIP-ka Extract garee.
+2. VS Code ka dooro File > Open Folder.
+3. Dooro folder-ka SmartGuard_Tech_Somali.
+4. Terminal ka fur gudaha VS Code.
+5. Samee virtual environment:
    py -m venv .venv
-   .venv\\Scripts\\activate
+6. Daar:
+   .venv\Scripts\Activate.ps1
+   Haddii PowerShell xannibo:
+   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+   .venv\Scripts\Activate.ps1
+7. Ku rakib Flask:
    pip install -r requirements.txt
-   ```
-
-5. Bilow website-ka:
-
-   ```bash
+8. Bilow:
    py app.py
-   ```
+9. Browser ka fur:
+   http://127.0.0.1:5000
 
-6. Browser-ka ka fur: http://127.0.0.1:5000
+SIDA LOO GELIYO GITHUB:
+Gudaha folder-ka project-ka:
+   git add .
+   git commit -m "Redesign SmartGuard Tech Somali website"
+   git push
 
-## Dalabka WhatsApp
+VERCEL:
+Mashruucan waa Flask app. Marka GitHub la push gareeyo, Vercel project-ka ku xir repository-ga. Hubi in Framework Preset uu yahay Flask iyo Root Directory uu yahay ./.
 
-Marka qofku buuxiyo foomka, browser-ku wuxuu furayaa WhatsApp oo wata xogta dalabka. Qofku waa inuu taabtaa **Send** si fariintu kuugu soo gaarto. Website-ku ma kaydiyo email ama phone number.
-
-## Ka hor intaadan internetka gelin
-
-- `templates/index.html`: beddel `https://www.yourdomain.com/` ee canonical URL marka domain-ka rasmiga ah la helo.
-- Hubi sawirrada internetka iyo in website-ka lagu martigeliyo HTTPS.
-- `robots.txt` iyo `sitemap.xml` waxay leeyihiin domain placeholder; ku beddel domain-kaaga.
-- Flask development server waxaa loogu talagalay tijaabo local ah. Hosting-ka production-ka isticmaal WSGI server/hosting taageera Python.
-- WhatsApp link-ku wuxuu ku shaqaynayaa lambarka ganacsiga +254795771818. Hubi in lambarku WhatsApp ku diiwaangashan yahay.
-
-## SEO
-
-Google Search Console ku dar domain-kaaga, xaqiiji lahaanshaha, kadibna gudbi `/sitemap.xml`. Qoraalka iyo product details-ka si joogto ah u cusboonaysii.
+MUHIIM:
+- Dalabka foomka waxaa lagu diyaariyaa WhatsApp; macmiilku waa inuu gujiyaa Send gudaha WhatsApp.
+- Website-ku ma kaydiyo xogta dalabka database, mana diro email otomaatig ah.
+- Hubi in lambarka WhatsApp-ka ganacsigu shaqaynayo.
+- SEO-ga waa in Google Search Console lagu xaqiijiyaa, sitemap-kana loo gudbiyaa.
