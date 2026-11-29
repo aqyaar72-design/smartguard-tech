@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SmartGuard Tech | CCTV, Access Control & Smart Security – Kenya iyo Soomaaliya</title>
-  <meta name="description" content="SmartGuard Tech waxay iibisaa oo rakibtaa CCTV cameras, access control, fire alarm iyo smart security gudaha Kenya iyo Soomaaliya. Dalbo qalab ama codso rakibid.">
+  <title>SmartGuard Tech | CCTV & Smart Security Kenya iyo Somalia</title>
+  <meta name="description" content="SmartGuard Tech: iibinta iyo rakibidda CCTV, access control, fire alarm iyo smart security ee Kenya iyo Soomaaliya. Codso qiimeyn.">
   <meta name="keywords" content="CCTV Kenya, CCTV Somalia, camera security, access control, fire alarm, smart security, rakibid CCTV, SmartGuard Tech">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.smartguard-tech.com/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SmartGuard Tech">
   <meta property="og:title" content="SmartGuard Tech | Amnigaaga waa mudnaantayada">
   <meta property="og:description" content="Iibinta, rakibidda iyo taageerada CCTV iyo qalabka amniga ee Kenya iyo Soomaaliya.">
   <meta property="og:url" content="https://www.smartguard-tech.com/">
@@ -20,6 +21,7 @@
   <meta name="twitter:title" content="SmartGuard Tech | CCTV, Access Control & Smart Security">
   <meta name="twitter:description" content="Iibinta, rakibidda iyo taageerada CCTV iyo qalabka amniga ee Kenya iyo Soomaaliya.">
   <meta name="twitter:image" content="https://www.smartguard-tech.com/static/images/hero-cctv-blue.png">
+  <meta name="twitter:image:alt" content="Kaamirooyin CCTV iyo qalabka amniga SmartGuard Tech">
   <meta name="theme-color" content="#071b35">
   <link rel="icon" type="image/png" sizes="192x192" href="{{ url_for('static', filename='favicon-192.png') }}">
   <link rel="icon" type="image/png" sizes="512x512" href="{{ url_for('static', filename='favicon-512.png') }}">
@@ -31,14 +33,33 @@
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
   <script type="application/ld+json">
   {
-    "@context":"https://schema.org",
-    "@type":"SecuritySystemSupplier",
-    "name":"SmartGuard Tech",
-    "url":"https://www.smartguard-tech.com/",
-    "email":"aqyaar72@gmail.com",
-    "telephone":"+254795771818",
-    "areaServed":["Kenya","Somalia"],
-    "description":"Iibinta, rakibidda iyo taageerada CCTV, access control iyo smart security."
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "SmartGuard Tech",
+    "url": "https://www.smartguard-tech.com/",
+    "logo": "https://www.smartguard-tech.com/static/images/smartguard-logo.png",
+    "image": "https://www.smartguard-tech.com/static/images/hero-cctv-blue.png",
+    "email": "aqyaar72@gmail.com",
+    "telephone": "+254795771818",
+    "description": "Iibinta, rakibidda iyo taageerada CCTV, access control iyo smart security.",
+    "areaServed": [
+      {"@type": "Country", "name": "Kenya"},
+      {"@type": "Country", "name": "Somalia"}
+    ],
+    "knowsAbout": [
+      "CCTV cameras",
+      "Access control systems",
+      "Fire alarm systems",
+      "Smart security",
+      "Installation and maintenance"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+254795771818",
+      "email": "aqyaar72@gmail.com",
+      "contactType": "customer service",
+      "areaServed": ["Kenya", "Somalia"]
+    }
   }
   </script>
 </head>
@@ -46,7 +67,7 @@
 <header class="site-header">
   <div class="container nav-wrap">
     <a class="brand" href="#home" aria-label="SmartGuard Tech bogga hore">
-      <img src="{{ url_for('static', filename='images/smartguard-logo.png') }}" alt="SmartGuard Tech logo">
+      <img src="{{ url_for('static', filename='images/smartguard-logo.png') }}" alt="SmartGuard Tech logo" loading="lazy" decoding="async">
     </a>
     <button class="menu-toggle" id="menuToggle" aria-label="Fur menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav class="main-nav" id="mainNav">
@@ -80,7 +101,7 @@
     </div>
     <div class="hero-visual">
       <div class="hero-image-frame">
-        <img src="{{ url_for('static', filename='images/hero-cctv-blue.png') }}" alt="Kaamirooyin CCTV casri ah oo buluug ah iyo qalabka amniga SmartGuard Tech">
+        <img src="{{ url_for('static', filename='images/hero-cctv-blue.png') }}" alt="Kaamirooyin CCTV casri ah oo buluug ah iyo qalabka amniga SmartGuard Tech" fetchpriority="high" decoding="async">
         <div class="image-shade"></div>
         <div class="floating-card"><span class="live-dot"></span><div><b>SMART SECURITY</b><small>La soco. Ilaali. Xakamee.</small></div></div>
         <div class="hero-tag">CCTV • ACCESS • SMART</div>
@@ -124,10 +145,10 @@
       <p>Guri, dukaan, xafiis, hotel ama dhisme ganacsi—waxaan kaa caawinaynaa inaad hesho qalabka ku habboon. Qiimaha iyo xirmada rakibidda waxaa laguugu caddeynayaa marka aan ogaano baahidaada.</p>
     </div>
     <div class="product-grid">
-      <article class="product-card"><div class="product-photo"><img src="{{ url_for('static', filename='images/cctv-equipment.png') }}" alt="CCTV cameras, NVR iyo DVR"><span class="product-label">CCTV</span></div><div class="product-info"><div class="product-kicker">LA SOCOD IYO ILAALIN</div><h3>CCTV Camera Systems</h3><p>Bullet, Dome, PTZ, IP cameras, NVR iyo DVR.</p><button class="text-button choose-product" data-product="CCTV Camera Systems">Dalbo qalabkan <span>↗</span></button></div></article>
-      <article class="product-card"><div class="product-photo"><img src="{{ url_for('static', filename='images/access-control-kit.png') }}" alt="Access control kit, magnetic lock iyo kaarar"><span class="product-label">ACCESS</span></div><div class="product-info"><div class="product-kicker">XAKAMAYN GELITAAN</div><h3>Access Control Systems</h3><p>Fingerprint, RFID card, keypad iyo magnetic locks.</p><button class="text-button choose-product" data-product="Access Control Systems">Dalbo qalabkan <span>↗</span></button></div></article>
-      <article class="product-card"><div class="product-photo"><img src="{{ url_for('static', filename='images/fire-alarm.png') }}" alt="Fire alarm control panel iyo digniin dab"><span class="product-label">FIRE SAFETY</span></div><div class="product-info"><div class="product-kicker">DIGNIIN IYO BADBAADO</div><h3>Fire Alarm Systems</h3><p>Control panel, smoke detector iyo manual call point.</p><button class="text-button choose-product" data-product="Fire Alarm Systems">Dalbo qalabkan <span>↗</span></button></div></article>
-      <article class="product-card"><div class="product-photo"><img src="{{ url_for('static', filename='images/smart-tech-store.png') }}" alt="Qalabka smart security oo dukaanka yaal"><span class="product-label">SMART TECH</span></div><div class="product-info"><div class="product-kicker">XALAL CASRI AH</div><h3>Smart Security Devices</h3><p>Video doorbell, smart lock, intercom iyo qalab kale.</p><button class="text-button choose-product" data-product="Smart Security Devices">Dalbo qalabkan <span>↗</span></button></div></article>
+      <article class="product-card"><div class="product-photo"><img src="{{ url_for('static', filename='images/cctv-equipment.png') }}" alt="CCTV cameras, NVR iyo DVR" loading="lazy" decoding="async"><span class="product-label">CCTV</span></div><div class="product-info"><div class="product-kicker">LA SOCOD IYO ILAALIN</div><h3>CCTV Camera Systems</h3><p>Bullet, Dome, PTZ, IP cameras, NVR iyo DVR.</p><button class="text-button choose-product" data-product="CCTV Camera Systems">Dalbo qalabkan <span>↗</span></button></div></article>
+      <article class="product-card"><div class="product-photo"><img src="{{ url_for('static', filename='images/access-control-kit.png') }}" alt="Access control kit, magnetic lock iyo kaarar" loading="lazy" decoding="async"><span class="product-label">ACCESS</span></div><div class="product-info"><div class="product-kicker">XAKAMAYN GELITAAN</div><h3>Access Control Systems</h3><p>Fingerprint, RFID card, keypad iyo magnetic locks.</p><button class="text-button choose-product" data-product="Access Control Systems">Dalbo qalabkan <span>↗</span></button></div></article>
+      <article class="product-card"><div class="product-photo"><img src="{{ url_for('static', filename='images/fire-alarm.png') }}" alt="Fire alarm control panel iyo digniin dab" loading="lazy" decoding="async"><span class="product-label">FIRE SAFETY</span></div><div class="product-info"><div class="product-kicker">DIGNIIN IYO BADBAADO</div><h3>Fire Alarm Systems</h3><p>Control panel, smoke detector iyo manual call point.</p><button class="text-button choose-product" data-product="Fire Alarm Systems">Dalbo qalabkan <span>↗</span></button></div></article>
+      <article class="product-card"><div class="product-photo"><img src="{{ url_for('static', filename='images/smart-tech-store.png') }}" alt="Qalabka smart security oo dukaanka yaal" loading="lazy" decoding="async"><span class="product-label">SMART TECH</span></div><div class="product-info"><div class="product-kicker">XALAL CASRI AH</div><h3>Smart Security Devices</h3><p>Video doorbell, smart lock, intercom iyo qalab kale.</p><button class="text-button choose-product" data-product="Smart Security Devices">Dalbo qalabkan <span>↗</span></button></div></article>
     </div>
     <div class="product-note"><span>ⓘ</span> Ma hubtid qalabka aad u baahan tahay? Noo sheeg goobtaada iyo ujeeddadaada; waxaan kaa caawinaynaa doorashada ku habboon.</div>
   </div>
@@ -136,8 +157,8 @@
 <section class="install-section" id="team">
   <div class="container install-grid">
     <div class="install-photos">
-      <img class="install-main" src="{{ url_for('static', filename='images/team-cctv-install.png') }}" alt="Shaqaale xirfad leh oo CCTV camera rakibaya">
-      <img class="install-small" src="{{ url_for('static', filename='images/team-access-install.png') }}" alt="Koox rakibaysa access control">
+      <img class="install-main" src="{{ url_for('static', filename='images/team-cctv-install.png') }}" alt="Shaqaale xirfad leh oo CCTV camera rakibaya" loading="lazy" decoding="async">
+      <img class="install-small" src="{{ url_for('static', filename='images/team-access-install.png') }}" alt="Koox rakibaysa access control" loading="lazy" decoding="async">
       <div class="install-stamp"><b>SMART</b><span>INSTALLATION<br>& SUPPORT</span></div>
     </div>
     <div class="install-copy">
@@ -199,7 +220,7 @@
 
 <footer class="site-footer">
   <div class="container footer-grid">
-    <div class="footer-brand"><img src="{{ url_for('static', filename='images/smartguard-logo.png') }}" alt="SmartGuard Tech"><p>Xalal amni oo casri ah: iibin, rakibid iyo taageero macaamiil gudaha Kenya iyo Soomaaliya.</p></div>
+    <div class="footer-brand"><img src="{{ url_for('static', filename='images/smartguard-logo.png') }}" alt="SmartGuard Tech" loading="lazy" decoding="async"><p>Xalal amni oo casri ah: iibin, rakibid iyo taageero macaamiil gudaha Kenya iyo Soomaaliya.</p></div>
     <div><h4>BOGAGGA</h4><a href="#home">Bogga Hore</a><a href="#services">Adeegyada</a><a href="#products">Alaabaha</a><a href="#team">Kooxdayada</a></div>
     <div><h4>ADEEGYO</h4><a href="#services">CCTV & IP Cameras</a><a href="#services">Access Control</a><a href="#services">Fire Alarm</a><a href="#services">Rakibid & Dayactir</a></div>
     <div><h4>NALA SOO XIRIIR</h4><a href="tel:+254795771818">+254 795 771 818</a><a href="mailto:aqyaar72@gmail.com">aqyaar72@gmail.com</a><span>Kenya & Soomaaliya</span></div>
